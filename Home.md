@@ -1,1 +1,1 @@
-Welcome to the Kinect wiki!
+# User's gesture recognition with Kinect
